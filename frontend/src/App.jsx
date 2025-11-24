@@ -20,7 +20,7 @@ const Convert = lazy(() => import("./pages/Convert.jsx"));
 const Protected = ({ children }) => (
   <ProtectedRoute>{children}</ProtectedRoute>
 );
-
+//dry principle
 function App() {
   const protectedRoutes = [
     { path: "/home", element: <Home /> },
